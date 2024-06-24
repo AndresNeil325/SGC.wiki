@@ -21,3 +21,22 @@ InterTécnicos es una empresa con 19 años de experiencia en el sector de la rep
   - Método de cálculo: (Número de Trabajos Rechazados / Total de Trabajos) * 100
   - Frecuencia de medición: Mensual
   - Responsable: Jefe de Calidad
+
+***Indicadores Financieros***
+
+  **Margen de beneficios por servicio (Porcentaje)**
+
+  **Retorno sobre la inversión en calidad (Porcentaje)**
+
+***Indicadores de Procesos Internos***
+
+  **Tiempo promedio de respuesta a solicitudes (Horas)**
+
+  **Cumplimiento de tiempos de entrega (Porcentaje)**
+
+***Indicadores de Crecimiento y Aprendizaje***
+
+  **Horas de capacitación por empleado (Horas)**
+
+  **Tasa de retención de empleados (Porcentaje)**
+
