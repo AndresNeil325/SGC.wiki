@@ -4,9 +4,9 @@
 
 InterTécnicos es una empresa con 19 años de experiencia en el sector de la reparación y mantenimiento de motores eléctricos, sistemas reductores, bombas de todo tipo, balanceo dinámico y análisis de vibraciones. Contamos con un equipo altamente calificado y experimentado, así como con tecnología de punta para ofrecer a nuestros clientes soluciones integrales y de alta calidad.
 
-**Tablero de Indicadores
+**Tablero de Indicadores**
 
-***Indicadores de Eficiencia Operacional
+***Indicadores de Eficiencia Operacional***
 
   **Tiempo de reparación (Horas/Avería)**
   - Definición: Promedio de horas empleadas para reparar cada avería.
@@ -14,9 +14,9 @@ InterTécnicos es una empresa con 19 años de experiencia en el sector de la rep
   - Frecuencia de medición: Mensual
   - Responsable: Jefe de Taller
 
-###Indicadores de Calidad
+***Indicadores de Calidad
 
-  **Tasa de rechazos/retrabajos (Porcentaje)
+  **Tasa de rechazos/retrabajos (Porcentaje)**
   - Definición: Porcentaje de trabajos que requieren retrabajo o son rechazados.
   - Método de cálculo: (Número de Trabajos Rechazados / Total de Trabajos) * 100
   - Frecuencia de medición: Mensual
