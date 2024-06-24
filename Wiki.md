@@ -25,18 +25,27 @@ InterTécnicos es una empresa con 19 años de experiencia en el sector de la rep
 ***Indicadores Financieros***
 
   **Margen de beneficios por servicio (Porcentaje)**
+  - Definición: Porcentaje de beneficio por cada unidad de servicio vendido.
+  - Método de cálculo: (Ingresos por Servicio - Costos Variables ) / Ingresos por Servicio.
+  - Frecuencia de medición: Mensual.
+  - Responsable: Departamento Financiero.
 
   **Retorno sobre la inversión en calidad (Porcentaje)**
+  - Definición: Ganancia como resultado directo de inversiones en iniciativas de calidad.
+  - Método de cálculo: (Beneficios Netos por Calidad - Costos de Implementación) / Costos de Implementación.
+  - Frecuencia de medición: Anual.
+  - Responsable: Departamento de Calidad.
 
 ***Indicadores de Procesos Internos***
 
   **Tiempo promedio de respuesta a solicitudes (Horas)**
+  - Definición: Rapidez de respuesta a solicitudes de clientes.
+  - Método de cálculo: (Tiempo Total de Respuesta / Número Total de Solicitudes).
+  - Frecuencia de medición: Trimestral.
+  - Responsable: Servicio al Cliente.
 
   **Cumplimiento de tiempos de entrega (Porcentaje)**
-
-***Indicadores de Crecimiento y Aprendizaje***
-
-  **Horas de capacitación por empleado (Horas)**
-
-  **Tasa de retención de empleados (Porcentaje)**
-
+  - Definición: Efectividad para cumplir con plazos acordados de entrega.
+  - Método de cálculo: (Número de Entregas a Tiempo / Número total de entregas).
+  - Frecuencia de medición: Semanal.
+  - Responsable: Departamento Logístico.
