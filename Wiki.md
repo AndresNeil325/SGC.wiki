@@ -14,7 +14,7 @@ InterTécnicos es una empresa con 19 años de experiencia en el sector de la rep
   - Frecuencia de medición: Mensual
   - Responsable: Jefe de Taller
 
-***Indicadores de Calidad
+***Indicadores de Calidad***
 
   **Tasa de rechazos/retrabajos (Porcentaje)**
   - Definición: Porcentaje de trabajos que requieren retrabajo o son rechazados.
