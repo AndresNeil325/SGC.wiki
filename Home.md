@@ -8,7 +8,7 @@ Este trabajo se estructura en seis secciones principales:
 
 **[2. Análisis de la situación financiera actual:](https://github.com/AndresNeil325/SGC/wiki/2.-Productos-Servicios)** Evaluación de los estados financieros de Intertecnicos para entender su posición económica y las áreas de oportunidad.
 
-**3. Identificación de los costos de producción:** Detalle de los costos fijos, variables e indirectos asociados a las operaciones de la empresa.
+**[3. Identificación de los costos de producción:](https://github.com/AndresNeil325/SGC/wiki/3.-Mercado-y-Competencia:)** Detalle de los costos fijos, variables e indirectos asociados a las operaciones de la empresa.
 
 **4. Identificación de los factores financieros que abarcan los SGC:** Análisis de las inversiones y los beneficios económicos derivados de la implementación de un SGC.
 
