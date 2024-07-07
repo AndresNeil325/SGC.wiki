@@ -2,7 +2,7 @@
 
 ## **Contexto de la Organización**
 
-### [1. Historia y Visión de la Empresa:]
+### [[1. Historia y Visión de la Empresa:]]
 
 ### 2. Productos/Servicios:
 
