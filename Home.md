@@ -4,7 +4,7 @@ Intertecnicos, reconocida por su compromiso con la calidad y la excelencia en el
 
 Este trabajo se estructura en seis secciones principales:
 
-**1. Contexto de la organización:** Descripción del mercado en el que opera Intertecnicos, incluyendo el análisis de la competencia y las tendencias del sector.
+**[https://github.com/AndresNeil325/SGC/wiki/1.-Historia-y-Visi%C3%B3n-de-la-Empresa 1. Contexto de la organización:]** Descripción del mercado en el que opera Intertecnicos, incluyendo el análisis de la competencia y las tendencias del sector.
 
 **2. Análisis de la situación financiera actual:** Evaluación de los estados financieros de Intertecnicos para entender su posición económica y las áreas de oportunidad.
 
