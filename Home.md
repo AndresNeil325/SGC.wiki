@@ -10,7 +10,7 @@ Este trabajo se estructura en seis secciones principales:
 
 **[3. Identificación de los costos de producción:](https://github.com/AndresNeil325/SGC/wiki/3.-Mercado-y-Competencia:)** Detalle de los costos fijos, variables e indirectos asociados a las operaciones de la empresa.
 
-**4. Identificación de los factores financieros que abarcan los SGC:** Análisis de las inversiones y los beneficios económicos derivados de la implementación de un SGC.
+**[4. Identificación de los factores financieros que abarcan los SGC:](https://github.com/AndresNeil325/SGC/wiki/4.-Estructura-Organizacional)** Análisis de las inversiones y los beneficios económicos derivados de la implementación de un SGC.
 
 **5. Diseño de los indicadores de gestión:** Creación de un conjunto de indicadores clave que permitan evaluar la efectividad de las estrategias enfocadas en la calidad y la eficiencia.
 
