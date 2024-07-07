@@ -12,7 +12,7 @@ Este trabajo se estructura en seis secciones principales:
 
 **[4. Identificación de los factores financieros que abarcan los SGC:](https://github.com/AndresNeil325/SGC/wiki/4.-Estructura-Organizacional)** Análisis de las inversiones y los beneficios económicos derivados de la implementación de un SGC.
 
-**5. Diseño de los indicadores de gestión:** Creación de un conjunto de indicadores clave que permitan evaluar la efectividad de las estrategias enfocadas en la calidad y la eficiencia.
+**[5. Diseño de los indicadores de gestión:](https://github.com/AndresNeil325/SGC/wiki/5.-An%C3%A1lisis-de-la-Situaci%C3%B3n-Financiera-Actual)** Creación de un conjunto de indicadores clave que permitan evaluar la efectividad de las estrategias enfocadas en la calidad y la eficiencia.
 
 **6. Análisis y conclusiones:** Interpretación de los resultados obtenidos y recomendaciones para la mejora continua.
 
