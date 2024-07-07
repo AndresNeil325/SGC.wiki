@@ -4,16 +4,16 @@ Intertecnicos, reconocida por su compromiso con la calidad y la excelencia en el
 
 Este trabajo se estructura en seis secciones principales:
 
-**1. [[Contexto de la organización]]:** Descripción del mercado en el que opera Intertecnicos, incluyendo el análisis de la competencia y las tendencias del sector.
+**[[1. Contexto de la organización]]:** Descripción del mercado en el que opera Intertecnicos, incluyendo el análisis de la competencia y las tendencias del sector.
 
-**2. [[Análisis de la Situación Financiera Actual]]:** Evaluación de los estados financieros de Intertecnicos para entender su posición económica y las áreas de oportunidad.
+**[[2. Análisis de la Situación Financiera Actual]]:** Evaluación de los estados financieros de Intertecnicos para entender su posición económica y las áreas de oportunidad.
 
-**3. [[Identificación de los costos de producción]]:** Detalle de los costos fijos, variables e indirectos asociados a las operaciones de la empresa.
+**[[3. Identificación de los costos de producción]]:** Detalle de los costos fijos, variables e indirectos asociados a las operaciones de la empresa.
 
-**4. [[Identificación de los factores financieros que abarcan los SGC]]:** Análisis de las inversiones y los beneficios económicos derivados de la implementación de un SGC.
+**[[4. Identificación de los factores financieros que abarcan los SGC]]:** Análisis de las inversiones y los beneficios económicos derivados de la implementación de un SGC.
 
-**5. [[Diseño de los indicadores de gestión]]:** Creación de un conjunto de indicadores clave que permitan evaluar la efectividad de las estrategias enfocadas en la calidad y la eficiencia.
+**[[5. Diseño de los indicadores de gestión]]:** Creación de un conjunto de indicadores clave que permitan evaluar la efectividad de las estrategias enfocadas en la calidad y la eficiencia.
 
-**6. [[Análisis y conclusiones]]:** Interpretación de los resultados obtenidos y recomendaciones para la mejora continua.
+**[[6. Análisis y conclusiones]]:** Interpretación de los resultados obtenidos y recomendaciones para la mejora continua.
 
 A través de este enfoque integral, buscamos proporcionar a Intertecnicos las herramientas necesarias para impulsar su rendimiento y consolidar su posición de liderazgo en el mercado. La implementación de estos indicadores no solo permitirá una gestión más eficaz de los recursos, sino que también fomentará una cultura de mejora continua, centrada en la calidad y la satisfacción del cliente.
