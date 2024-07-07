@@ -6,7 +6,7 @@ Este trabajo se estructura en seis secciones principales:
 
 **1. [[Contexto de la organización]]:** Descripción del mercado en el que opera Intertecnicos, incluyendo el análisis de la competencia y las tendencias del sector.
 
-**2. [[Análisis de la Situación Financiera Actual]]:(https://github.com/AndresNeil325/SGC/wiki/2.-Productos-Servicios)** Evaluación de los estados financieros de Intertecnicos para entender su posición económica y las áreas de oportunidad.
+**2. [[Análisis de la Situación Financiera Actual]]:** Evaluación de los estados financieros de Intertecnicos para entender su posición económica y las áreas de oportunidad.
 
 **3. [[Identificación de los costos de producción]]:** Detalle de los costos fijos, variables e indirectos asociados a las operaciones de la empresa.
 
