@@ -14,6 +14,6 @@ Este trabajo se estructura en seis secciones principales:
 
 **[5. Diseño de los indicadores de gestión:](https://github.com/AndresNeil325/SGC/wiki/5.-An%C3%A1lisis-de-la-Situaci%C3%B3n-Financiera-Actual)** Creación de un conjunto de indicadores clave que permitan evaluar la efectividad de las estrategias enfocadas en la calidad y la eficiencia.
 
-**6. Análisis y conclusiones:** Interpretación de los resultados obtenidos y recomendaciones para la mejora continua.
+**[[6. Análisis y conclusiones]]:** Interpretación de los resultados obtenidos y recomendaciones para la mejora continua.
 
 A través de este enfoque integral, buscamos proporcionar a Intertecnicos las herramientas necesarias para impulsar su rendimiento y consolidar su posición de liderazgo en el mercado. La implementación de estos indicadores no solo permitirá una gestión más eficaz de los recursos, sino que también fomentará una cultura de mejora continua, centrada en la calidad y la satisfacción del cliente.
