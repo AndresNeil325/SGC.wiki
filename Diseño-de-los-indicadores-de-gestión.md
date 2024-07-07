@@ -1,5 +1,3 @@
-# **Diseño de Indicadores de Gestión**
-
 ***Indicadores de Eficiencia Operacional***
 
   **Tiempo de reparación (Horas/Avería)**
