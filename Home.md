@@ -1,1 +1,19 @@
-Welcome to the SGC wiki!
+El presente trabajo tiene como objetivo principal el diseño y la implementación de un tablero de indicadores de gestión enfocado en la creación de valor a través de los Sistemas de Gestión de Calidad (SGC) en Intertecnicos, una empresa colombiana dedicada al mantenimiento de motores eléctricos. En un entorno empresarial altamente competitivo y en constante evolución, la capacidad de gestionar eficazmente la calidad y la eficiencia operativa es crucial para asegurar el crecimiento y la sostenibilidad a largo plazo.
+
+Intertecnicos, reconocida por su compromiso con la calidad y la excelencia en el servicio, enfrenta el desafío de optimizar sus procesos y maximizar su rentabilidad mediante la implementación de un SGC robusto. Para ello, se ha desarrollado un conjunto de indicadores de gestión que permiten monitorear y evaluar continuamente el desempeño de la empresa en áreas clave como la rentabilidad financiera, la eficiencia operativa, la satisfacción del cliente, y la innovación.
+
+Este trabajo se estructura en seis secciones principales:
+
+Contexto de la organización: Descripción del mercado en el que opera Intertecnicos, incluyendo el análisis de la competencia y las tendencias del sector.
+
+Análisis de la situación financiera actual: Evaluación de los estados financieros de Intertecnicos para entender su posición económica y las áreas de oportunidad.
+
+Identificación de los costos de producción: Detalle de los costos fijos, variables e indirectos asociados a las operaciones de la empresa.
+
+Identificación de los factores financieros que abarcan los SGC: Análisis de las inversiones y los beneficios económicos derivados de la implementación de un SGC.
+
+Diseño de los indicadores de gestión: Creación de un conjunto de indicadores clave que permitan evaluar la efectividad de las estrategias enfocadas en la calidad y la eficiencia.
+
+Análisis y conclusiones: Interpretación de los resultados obtenidos y recomendaciones para la mejora continua.
+
+A través de este enfoque integral, buscamos proporcionar a Intertecnicos las herramientas necesarias para impulsar su rendimiento y consolidar su posición de liderazgo en el mercado. La implementación de estos indicadores no solo permitirá una gestión más eficaz de los recursos, sino que también fomentará una cultura de mejora continua, centrada en la calidad y la satisfacción del cliente.
