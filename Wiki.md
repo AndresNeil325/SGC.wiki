@@ -198,6 +198,7 @@ Salidas de Efectivo: $50,000,000 COP
 
 Flujo Neto de Efectivo de Financiamiento: $50,000,000 COP
 
+Te amo...
 
 **Tablero de Indicadores**
 
