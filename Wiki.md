@@ -4,6 +4,17 @@
 
 InterTécnicos es una empresa con 19 años de experiencia en el sector de la reparación y mantenimiento de motores eléctricos, sistemas reductores, bombas de todo tipo, balanceo dinámico y análisis de vibraciones. Contamos con un equipo altamente calificado y experimentado, así como con tecnología de punta para ofrecer a nuestros clientes soluciones integrales y de alta calidad.
 
+**Contexto de la Organización**
+
+Historia y Visión de la Empresa: Breve descripción de la trayectoria de la empresa, misión, visión y valores.
+
+Productos/Servicios: Descripción de los productos o servicios principales que ofrece la empresa.
+
+Mercado y Competencia: Descripción del mercado en el que opera la empresa, incluyendo una visión general de los competidores más importantes.
+
+Estructura Organizacional: Descripción de la estructura interna de la organización, incluyendo los departamentos clave y su función.
+
+
 **Tablero de Indicadores**
 
 ***Indicadores de Eficiencia Operacional***
